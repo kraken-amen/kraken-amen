@@ -1,7 +1,7 @@
 <!-- ═════════════ HEADER (animated wave) ═════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=0,2,12,24&text=AMEN&fontColor=ffffff&fontSize=80&fontAlignY=38&animation=fadeIn&desc=Cloud%20%26%20Cybersecurity%20Engineer&descSize=22&descAlignY=60" width="100%" />
+<img src="https://raw.githubusercontent.com/kraken-amen/kraken-amen/main/header.svg" width="100%" alt="Amen - Cloud & Cybersecurity Engineer" />
 
 <a href="https://github.com/kraken-amen">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=00FF88&center=true&vCenter=true&multiline=false&width=700&height=50&lines=%24+whoami+%E2%86%92+Amen;Cloud+%26+Cybersecurity+Engineering+Student;Full-Stack+Engineer+%7C+Freelance;Building+secure%2C+scalable+systems+%E2%98%81%EF%B8%8F" alt="Typing SVG" />
@@ -32,7 +32,7 @@ I enjoy clean architectures, solid pipelines, and products that are not only fun
 $ git log --oneline --graph --all
 
 * a1b2c3d  (HEAD -> now)  Engineering cycle: Cloud & Cybersecurity
-* 9f8e7d6  Graduated 🎓 — Business Intelligence background
+* 9f8e7d6  Graduated - Business Intelligence background
 * 5c4b3a2  End-of-studies project: stock management web app for Tunisie Telecom
 * 3d2e1f0  Freelance Full-Stack Engineer — real client projects
 * 0a9b8c7  Started learning, never stopped 🚀
@@ -134,6 +134,6 @@ $ git log --oneline --graph --all
 
 ⭐️ *Always curious. Always building. Always securing.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=0,2,12,24&section=footer" width="100%" />
+
 
 </div>
