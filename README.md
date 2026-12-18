@@ -91,10 +91,6 @@ $ git log --oneline --graph --all
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kraken-amen&bg_color=0D1117&color=00FF88&line=00FF88&point=FFFFFF&area=true&area_color=00FF88&hide_border=true" width="100%" />
-
-<br/>
-
 <!-- 🐍 Snake animation (needs the snake.yml workflow — see instructions) -->
 <img src="https://raw.githubusercontent.com/kraken-amen/kraken-amen/output/github-snake-dark.svg" width="100%" alt="snake animation" />
 
